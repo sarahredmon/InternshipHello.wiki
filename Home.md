@@ -1,1 +1,1 @@
-Various resources will be listed here.
+Various resources will be listed here in the Wiki.
